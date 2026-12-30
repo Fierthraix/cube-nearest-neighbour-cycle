@@ -1,0 +1,19 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Midpoints
+Checking Moments
+'Contact.square_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.nonincident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.positive_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact.entry_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom check passed.
+Atoms {'V': 42, 'M': 51, 'E': 3, 'U': 310, 'B': 377, 'J': 3, 'W': 349} total layer mass 2673786407767071/25000000000000
+Strict lower bounds in millionths for both diagonal entries and determinant [933, 17682, 12]
+Verified PSD for 900 nonzero frequency triples plus the zero mode.
+Interval cross-check passed for all 900 nonzero triples.

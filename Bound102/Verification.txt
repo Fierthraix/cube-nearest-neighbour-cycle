@@ -1,0 +1,37 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Fourier
+Checking FourierBound
+Checking Layers
+Checking Upper102
+Checking Seed88
+'BoxLP.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.scaled_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.face_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.total_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.exact_mass' does not depend on any axioms
+'BoxLP.Layers.upper102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed88.cert' depends on axioms: [propext]
+'Seed88.dist_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed88.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed88.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed88.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed88.must_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed88.fixed_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxLP.Layers.many_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom check passed.
+Square19: excluded 177100 patterns at squared distance 83868160000/10^12, nodes 1856512, maximum depth 79
+Frequency triples 297 F(0) = 102845909811/1000000000
+tensor 0 range -7879397 581369
+tensor 1 range -21812865 240570
+tensor 2 range -35765176 95797
+tensor 3 range -49737696 -20000
+tensor 4 range -12370491061 13760567593
+test 0 cells 27 by depth 1 4 16 6
+test 1 cells 21 by depth 1 6 14
+test 2 cells 13 by depth 1 6 6
+test 3 cells 1 by depth 1
+test 4 cells 50971 by depth 1 4 20 120 214 72 60 172 596 2268 8762 29444 9238
+All five polynomial tests passed.
